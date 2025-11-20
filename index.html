@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume Builder</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="container">
+    <form class="resume-form">
+      <h2>Build Your Resume</h2>
+      <label for="name">Name</label>
+      <input id="name" name="name" placeholder="Enter Full Name" type="text" required>
+
+      <label for="email">Email</label>
+      <input id="email" name="email" placeholder="Enter your email" type="email" required>
+
+      <label for="summary">Professional Summary</label>
+      <textarea id="summary" name="summary" placeholder="Brief summary about you"></textarea>
+
+      <label for="experience">Experience</label>
+      <textarea id="experience" name="experience" placeholder="List your recent experience"></textarea>
+
+      <label for="skills">Skills</label>
+      <textarea id="skills" name="skills" placeholder="Enter your skills"></textarea>
+
+      <label for="education">Education</label>
+      <textarea id="education" name="education" placeholder="Enter your Education"></textarea>
+
+      <label for="contact">Other Contact Info</label>
+      <input id="contact" name="contact" placeholder="+91 1234567890" type="text">
+    </form>
+    <div class="resume-preview">
+      <h1>Jane Doe</h1>
+      <p><strong>Email:</strong> your@email.com</p>
+      <h2>Professional Summary</h2>
+      <p>Motivated frontend developer with experience in responsive website development.</p>
+      <h2>Experience</h2>
+      <ul>
+        <li>Frontend Developer at XYZ, 2024–25</li>
+        <li>Web Intern at ABC Studio, 2023–24</li>
+      </ul>
+      <h2>Skills</h2>
+      <p>HTML, CSS, JavaScript, React</p>
+      <h2>Education</h2>
+      <p>B.Tech in Computer Science,University, 2024</p>
+      <h2>Other Contact Info</h2>
+      <p>+91 1234567890</p>
+    </div>
+  </div>
+</body>
+</html>
